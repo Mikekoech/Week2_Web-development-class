@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+ <html>
+     <head>
+        <title>MERN GROUP</title>
+     </head>
+     <body>
+        <h1>Enhanced HTML Elements</h1>
+        <h2>Definition list</h2>
+        <dl>
+            <dt>USA</dt>
+            <dd>United States Of America</dd>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets</dd>
+            <dt>JS</dt>
+            <dd>JavaScript</dd>
+        </dl>
+        <h2>Nested Lists</h2>
+        <ol type="1">
+            <li>Cars
+                <ol type="i">
+                    <li>Honda</li>
+                    <h2>Images</h2>
+                    <img src="https://images.pexels.com/photos/32164481/pexels-photo-32164481.jpeg" alt="Honda civic" width="500" height="700">
+                    <li>BMW</li>
+                    <h2>Video</h2>
+                    <video width="500" height="300" controls>
+                        <source src="https://www.pexels.com/download/video/5951267/" type="video/mp4">
+                        Your browser does not support the video playback.
+                    </video>
+                    <li>Toyota</li>
+                        <ol type="a">
+                            <li>Corolla</li>
+                            <h2>Audio</h2>
+                            <audio controls>
+                                <source src="https://audiojungle.net/item/ambient-music/59903841" type="audio/mpeg">
+                                Your browser does not support the audio playback.
+                            </audio>
+                            <li>Camry</li>
+                            <li>Prius</li>
+                        </ol>
+                </ol>
+            <li>Motorbikes
+                <ol type="i">
+                    <li>Yamaha</li>
+                    <li>Kawasaki</li>
+                    <li>Ducati</li>
+                    <ol>
+                        <li>Monster</li>
+                        <li>Panigale</li>
+                        <li>Multistrada</li>
+                    </ol>
+                </ol>
+            </li>
+            </li>
+        </ol>
+        <h2>Multimedia</h2>
+        <h3>Images</h3>
+        <img src="" alt="" width="500" height="700">
+        <h3>Audio</h3>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio playback.
+        </audio>
+        <h3>Video</h3>
+        <video width="500" height="300" controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video playback.
+        </video>
+        <h3>Tables</h3>
+        <table border="1">
+            <tr>
+                <th>Car</th>
+                <th>Model</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>Toyota</td>
+                <td>Corolla</td>
+                <td>2020</td>
+            </tr>
+            <tr>
+                <td>Honda</td>
+                <td>Civic</td>
+                <td>2019</td>
+            </tr>
+            <tr>
+                <td>Ford</td>
+                <td>Mustang</td>
+                <td>2021</td>
+            </tr>
+        </table>
+        <h4>Forms
+            <form action="/submit" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"><br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"><br>
+                <label for="">Gender:</label>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label><br>
+                <label for="Country">Country:</label>
+                <select id="country" name="country">
+                    <option value="">--Select Country</option>
+                    <option value="usa">USA</option>
+                    <option value="Kenya">Kenya</option>
+                    <option value="canada">Canada</option>
+                    <option value="uk">UK</option>
+                </select>
+                <br>
+                <label for="comments">Comments:</label>
+                <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br>
+                <input type="submit" value="Submit">
+            </form>
+        </h4>
+     </body>
+ </html>
